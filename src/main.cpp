@@ -1,24 +1,23 @@
-#include <string.h>
-
+#include <cstring>
 #include <vector>
 #include <iostream>
 
 using std::vector;
 using std::cout;
 
-#include "trackstate.h"
-#include "input.h"
-#include "mode.h"
-#include "license.h"
-#include "student.h"
-#include "multiarray.h"
-#include "variablestrings.h"
-#include "linkedlist.h"
-#include "class.h"
-#include "recursion.h"
+#include "logging.h"
+
+#ifdef bintree 
+	#include "bintree.h"
+#endif
 
 int main()
 {
+
+#ifdef bintree
+
+    DEBUG("Testando libbintree");
+
     TreeNode * root = new TreeNode;
 
     root->data = 1;
@@ -62,7 +61,7 @@ int main()
     cout << "The largest value (recursion): " << findLargestValueRecursive( root ) << "\n";
 
     cout << "The largest value (stack): " << findLargestValueStacked( root ) << "\n";
-
+#endif
 	return 0;
 }
 

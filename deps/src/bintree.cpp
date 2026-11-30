@@ -1,7 +1,7 @@
 #include <iostream>
 #include <stack>
 
-#include "recursion.h"
+#include "bintree.h"
 
 using std::cout;
 using std::stack;
