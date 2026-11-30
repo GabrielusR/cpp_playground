@@ -11,3 +11,5 @@ endif()
 add_library(bintree ${LIB_TYPE} "${SOURCE_DIR}/bintree.cpp" "${INCLUDE_DIR}/bintree.h")
 target_include_directories(bintree PUBLIC "${INCLUDE_DIR}")
 target_compile_definitions(bintree PRIVATE $<$<CONFIG:Debug>:YDEBUG> $<$<CONFIG:Release>:NDEBUG>)
+
+#TODO Add targets to the other libraries.
